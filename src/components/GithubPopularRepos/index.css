@@ -1,0 +1,22 @@
+/* Write your CSS here */
+
+#root,
+.name1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.language-bar {
+  display: flex;
+  gap: 16px;
+}
+.repo-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.main-heading {
+  font-family: 'Lobster';
+}
